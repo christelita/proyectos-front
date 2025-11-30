@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;   /* 👈 acordarme que esto hace que estén uno abajo del otro */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+
+#contador {
+    width: 150px;
+    height: 200px;
+    background-color: #34e5d1; 
+    color: white;
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border: 3px solid #0e8a82; 
+    user-select: none;           
+    cursor: pointer;             /* para que se vea clickeable💛 */
+}

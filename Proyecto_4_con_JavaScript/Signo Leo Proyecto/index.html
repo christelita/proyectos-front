@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi signo del zodiaco</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Este es el link a CSS (mínimo) -->
+  <link rel="stylesheet" href="ASSETS/CSS/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="#">Mi Signo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">León de Peluche🦁</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="p-5 bg-white shadow-sm mt-3">
+    <div class="container">
+      <h1 class="fw-bold text-danger">Leo🧡</h1>
+      <p class="fs-5">
+        El signo más radiante del zodiaco ✨  
+        Fuerza, brillo, liderazgo y corazón. Los leo se destacan en todas las areas 
+        pero a veces su temperamento les juega en contra.
+      </p>
+    </div>
+  </div>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="container mt-4">
+    <div class="row g-4">
+
+      <!-- Artículo -->
+      <div class="col-md-4">
+        <h2 class="text-danger">Características de Leo</h2>
+        <p>💫 Leo es un signo de fuego regido por el Sol, símbolo de energía, brillo y confianza.
+        Las personas de Leo suelen destacar por su entusiasmo y su fuerza interior: tienen una presencia que irradia seguridad y una gran capacidad para inspirar a los demás.
+        Creativos, apasionados y nobles, los leoninos buscan dejar huella en todo lo que hacen, siempre guiados por su corazón y su deseo de dar lo mejor de sí.</p>
+      </div>
+
+      <!-- Aside -->
+      <div class="col-md-4">
+        <h3 class="text-danger">Dato curioso de Leo 🌿</h3>
+        <p>A los Leo les encanta brillar, pero no solo por vanidad, sino porque disfrutan inspirar y contagiar su entusiasmo a los demás. 🌞
+        Tienen un talento natural para liderar y suelen destacar sin proponérselo, incluso en grupos nuevos o situaciones desconocidas.
+        Aunque parecen muy seguros, en el fondo necesitan sentirse valorados y queridos por las personas importantes en su vida 💛.</p>
+      </div>
+
+      <!-- Imagen + botón + alerta (todo en la misma columna) -->
+      <div class="col-md-4 text-center">
+        <figure>
+          <!-- Bootstrap: d-block (block), mx-auto (centrar), img-fluid (responsiva) -->
+          <img src="ASSETS/IMG/leo1.png" alt="Leo mirando al cielo"
+               class="d-block mx-auto img-fluid img-hero">
+          <figcaption class="mt-2">El león, rey del zodiaco.</figcaption>
+        </figure>
+
+        <!-- Botón de acción (inmediatamente debajo de la imagen) -->
+        <div class="d-grid mt-3">
+          <button class="btn btn-primary btn-lg">Ordena tu Leo peluche aquí🦁</button>
+        </div>
+
+        <!-- Alerta informativa -->
+        <div class="alert alert-info mt-3" role="alert">
+          ¡Este sitio está en construcción, pronto más contenido! ✨
+        </div>
+      </div>
+
+    </div> <!-- /row -->
+
+    <!-- Sección 2 -->
+    <div class="mt-5">
+      <h2 class="text-danger">Datos sobre Leo</h2>
+      <ul class="list-group">
+        <li class="list-group-item">Les gusta ser el centro de la atención.</li>
+        <li class="list-group-item">Muy leales como amigos.</li>
+        <li class="list-group-item">Líderes naturales.</li>
+      </ul>
+    </div>
+  </div> <!-- /container -->
+
+  <button id="btn-arriba" class="btn btn-danger position-fixed bottom-0 end-0 m-4">
+  Ir arriba ⬆️
+</button>
+
+  <!-- FOOTER -->
+  <footer class="text-center mt-5 py-3 bg-white shadow-sm">
+    <p> Christel Vial Front End Trainee · 2025</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="ASSETS/JS/script.js"></script>
+
+</body>
+</html>

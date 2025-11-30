@@ -1,0 +1,16 @@
+/* Fondo claro solicitado (regla mínima en /ASSETS/CSS) */
+body {
+  background-color: lightblue;
+}
+
+/* Tamaño fijo solicitado para la imagen principal.
+   object-fit: cover mantiene la imagen centrada y recortada si su proporción original no es 4:3 */
+.img-hero {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+
+#btn-arriba {
+  z-index: 9999; /* para que quede encima de todo */
+}
