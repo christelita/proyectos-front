@@ -1,0 +1,13 @@
+/* _mixins.scss */
+
+/* Mixin para centrar con flex */
+@mixin center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Mixin para box shadow */
+@mixin box-shadow($x: 0px, $y: 4px, $blur: 10px, $color: rgba(0,0,0,0.1)) {
+  box-shadow: $x $y $blur $color;
+}

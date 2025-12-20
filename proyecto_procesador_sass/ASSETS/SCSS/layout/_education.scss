@@ -1,0 +1,11 @@
+/* layout/_education.scss */
+@use '../abstracts/variables' as v;
+.content {
+  padding: 3rem 1.5rem;
+  background-color: v.$color-bg;
+}
+
+.content > .card + .card {
+  margin-top: 3rem;
+}
+

@@ -1,0 +1,11 @@
+/* layout/_footer.scss */
+@use '../abstracts/variables' as v;
+.footer {
+  margin-top: 4rem;
+  padding: 2rem;
+  text-align: center;
+  background-color: v.$color-secondary;
+  color: white;
+  font-size: 0.9rem;
+}
+

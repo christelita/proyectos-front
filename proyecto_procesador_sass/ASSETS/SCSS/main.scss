@@ -1,0 +1,23 @@
+/* main.scss */
+
+/* ABSTRACTS */
+@use 'abstracts/variables';
+@use 'abstracts/mixins';
+
+/* BASE */
+@use 'base/reset';
+@use 'base/base';
+
+/* LAYOUT */
+@use 'layout/header';
+@use 'layout/hero';
+@use 'layout/education';
+@use 'layout/footer';
+
+/* COMPONENTS */
+@use 'components/nav';
+@use 'components/card';
+
+/* THEMES */
+@use 'themes/christmas';
+@use 'themes/summer';

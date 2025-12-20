@@ -1,0 +1,36 @@
+@use '../abstracts/variables' as v;
+
+body {
+  font-family: v.$font-main;
+  background-color: v.$color-bg;
+  color: v.$color-text;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: v.$font-heading;
+}
+
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+   font-size:2rem;
+   margin-bottom: 0.75rem;
+}
+
+p {
+  max-width: 65ch;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+

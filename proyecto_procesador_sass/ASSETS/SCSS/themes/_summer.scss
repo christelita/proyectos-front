@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as v;
+
+.theme-summer {
+  .hero {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+  }
+
+  .card__title {
+    color: #ff9800;
+  }
+}

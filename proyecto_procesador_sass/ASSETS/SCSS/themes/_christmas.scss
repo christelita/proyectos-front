@@ -1,0 +1,11 @@
+@use '../abstracts/variables' as v;
+
+.theme-christmas {
+  .hero {
+    background: linear-gradient(135deg, #b11226, #0f7b0f);
+  }
+
+  .card__title {
+    color: #b11226;
+  }
+}
